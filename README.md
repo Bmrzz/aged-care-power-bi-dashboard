@@ -1,5 +1,9 @@
 # Aged Care Services in the Northern Territory
 
+![Power BI dashboard](dashboard.png)
+
+**Interactive version:** https://bmrzz.github.io/aged-care-power-bi-dashboard/
+
 A Power BI dashboard analysing aged care services in the Northern Territory, built from public Australian Government data.
 
 ## Project question
